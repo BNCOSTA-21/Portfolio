@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-bncosta",
+  "version": "1.0.0",
+  "description": "Portfólio Profissional BN Costa",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "author": "BN Costa",
+  "license": "ISC"
+}

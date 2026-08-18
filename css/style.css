@@ -1,0 +1,717 @@
+/* ======== THEME ROOT ======== */
+:root {
+    --bg-dark: #00020a;
+    --bg-glass: rgba(13, 17, 28, 0.65);
+    --bg-hover: rgba(26, 32, 48, 0.8);
+    
+    --tech-green: #00ff7e; /* Neon Cyan-Green mais agressivo */
+    --tech-green-dim: rgba(0, 255, 126, 0.12);
+    --tech-green-glow: rgba(0, 255, 126, 0.4);
+    
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    
+    --border-glass: rgba(0, 255, 126, 0.15);
+    
+    --font-ui: 'Outfit', sans-serif;
+    --font-code: 'JetBrains Mono', monospace;
+
+    --sidebar-width: 320px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: var(--font-ui);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 { font-weight: 700; color: #fff; line-height: 1.3; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+.tech-green-text { color: var(--tech-green) !important; }
+.text-glow { text-shadow: 0 0 10px var(--tech-green-glow); }
+.text-muted { color: var(--text-muted); }
+.text-center { text-align: center; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mt-4 { margin-top: 2rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-3 { margin-bottom: 1.5rem; }
+.mb-5 { margin-bottom: 3rem; }
+.linkedin-blue { color: #0a66c2 !important; }
+.whatsapp-green { color: #25d366 !important; }
+.border-green-heavy { border: 1px solid rgba(0, 255, 126, 0.4) !important; border-top: 4px solid var(--tech-green) !important;}
+
+/* ======== CIBER BACKGROUND GRID ======== */
+.cyber-grid {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: 
+        linear-gradient(rgba(0, 255, 126, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 126, 0.02) 1px, transparent 1px);
+    background-size: 40px 40px;
+    z-index: -1;
+    pointer-events: none;
+}
+.cyber-grid::after {
+    content: '';
+    position: absolute;
+    top:0; left:0; width: 100%; height: 100%;
+    background: radial-gradient(circle at center, transparent 0%, var(--bg-dark) 90%);
+}
+
+/* ======== TOP BAR ======== */
+.top-bar {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 75px;
+    background: rgba(0, 2, 10, 0.85);
+    backdrop-filter: blur(16px) saturate(180%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.hamburger-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-main);
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.hamburger-btn:hover { color: var(--tech-green); transform: scale(1.05); }
+
+.top-contacts {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.top-contacts span {
+    font-family: var(--font-code);
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    display: none;
+    align-items: center;
+    gap: 8px;
+}
+@media (min-width: 600px) { .top-contacts span { display: flex; } }
+
+.top-linkedin {
+    color: #fff;
+    font-size: 2rem;
+    transition: all 0.3s;
+}
+.top-linkedin:hover {
+    color: var(--tech-green);
+    text-shadow: 0 0 15px rgba(0, 255, 126, 0.4);
+    transform: scale(1.1);
+}
+
+/* ======== SIDEBAR RESPONSIVA ======== */
+/* A sidebar é fixada à esquerda com largura predefinida. 
+   Usa 100dvh para melhor suporte à barra de navegação retrátil dos navegadores mobile. */
+.sidebar {
+    position: fixed;
+    top: 0; left: calc(var(--sidebar-width) * -1);
+    width: var(--sidebar-width);
+    max-width: 85vw; /* Previne cobrir 100% da tela em smartphones de 320px */
+    height: 100vh;
+    height: 100dvh; /* Altura dinâmica do viewport no mobile */
+    background: rgba(8, 12, 21, 0.98);
+    backdrop-filter: blur(20px);
+    border-right: 1px solid var(--border-glass);
+    z-index: 200;
+    transition: left 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    box-shadow: 15px 0 50px rgba(0,0,0,0.8);
+}
+.sidebar.active { left: 0; }
+
+.sidebar-header {
+    padding: 30px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.sidebar-logo {
+    font-weight: 800;
+    font-size: 1.6rem;
+    color: #fff;
+    letter-spacing: -0.5px;
+}
+.close-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: transform 0.3s, color 0.3s;
+}
+.close-btn:hover { color: #ff3333; transform: rotate(90deg); }
+
+.sidebar-nav {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.nav-item {
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--text-muted);
+    border-radius: 8px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: all 0.25s;
+}
+.nav-item i { width: 22px; text-align: center; }
+.nav-item:hover {
+    background: var(--tech-green-dim);
+    color: var(--tech-green);
+    transform: translateX(8px);
+}
+
+.sidebar-footer { padding: 25px; border-top: 1px solid rgba(255,255,255,0.05); }
+
+.linkedin-btn, .github-btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%; padding: 14px;
+    border-radius: 8px; font-weight: 600; font-size: 1rem; transition: background 0.3s;
+}
+.linkedin-btn { background: #0a66c2; color: #fff; }
+.linkedin-btn:hover { background: #084e96; }
+.github-btn { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.2);}
+.github-btn:hover { background: rgba(255,255,255,0.2); border-color: #fff;}
+
+/* ======== UI COMPONENTS: GLASS CARDS & BUTTONS ======== */
+.glass-card {
+    background: var(--bg-glass);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px) saturate(160%);
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    transition: all 0.4s;
+    position: relative;
+    overflow: hidden;
+}
+
+.hover-glow:hover {
+    transform: translateY(-5px);
+    border-color: var(--border-glass);
+    box-shadow: 0 20px 40px rgba(0, 255, 126, 0.08);
+}
+.hover-glow::before {
+    content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 100%;
+    background: var(--tech-green);
+    transform: scaleY(0); transform-origin: bottom;
+    transition: transform 0.4s ease-out;
+}
+.hover-glow:hover::before { transform: scaleY(1); }
+
+.btn-cyber, .btn-outline {
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: all 0.3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+}
+.btn-cyber {
+    background: var(--tech-green);
+    color: #000;
+    box-shadow: 0 0 15px var(--tech-green-glow);
+}
+.btn-cyber:hover {
+    background: #00e06d;
+    box-shadow: 0 0 30px rgba(0,255,126,0.6);
+    transform: translateY(-2px);
+}
+.btn-outline {
+    background: rgba(255,255,255,0.02);
+    color: var(--text-main);
+    border: 1px solid rgba(255,255,255,0.15);
+}
+.btn-outline:hover {
+    background: rgba(255,255,255,0.06);
+    border-color: #fff;
+    transform: translateY(-2px);
+}
+
+/* ======== MAIN CONTENT ======== */
+.main-content {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 140px 5% 80px;
+}
+
+/* ======== ANIMAÇÕES E REVELAÇÃO DO CONTEÚDO (GSAP + MOTION.DEV) ======== */
+/* Nota Importante: As bibliotecas GSAP (para textos) e Motion.dev (para cards) gerenciam 
+   os estados iniciais e as transições de scroll dinamicamente via JS.
+   Não definimos 'opacity: 0' estático aqui para evitar que o conteúdo fique invisível 
+   ou preso em tela preta caso o JavaScript não execute imediatamente. */
+.fade-in, .reveal {
+    will-change: opacity, transform; /* Otimização para GPU acceleration */
+}
+
+/* Fallback de animação CSS padrão (ativado via JS se necessário) */
+.reveal.active {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======== GERAIS SECT ======== */
+.section-title { font-size: 2.2rem; margin-bottom: 20px; display: flex; align-items: center; gap: 15px;}
+.section-subtitle { font-size: 1.15rem; color: var(--text-muted); max-width: 800px; margin: 0 auto; }
+
+/* ======== HERO ======== */
+.hero { margin-bottom: 100px; }
+.hero-badge {
+    display: inline-block; padding: 6px 14px;
+    background: var(--tech-green-dim); color: var(--tech-green);
+    border: 1px solid var(--border-glass); border-radius: 4px;
+    font-size: 0.9rem; font-family: var(--font-code); margin-bottom: 25px;
+}
+.badge-icon { font-size: 1.5rem !important; vertical-align: baseline; }
+.hero-name { font-size: clamp(3.5rem, 7vw, 5rem); font-weight: 800; letter-spacing: -2px; margin-bottom: 5px; }
+.hero-role { font-size: clamp(1.4rem, 3.5vw, 2rem); margin-bottom: 25px; color: var(--text-muted); font-weight: 500;}
+.hero-bio { font-size: 1.25rem; color: var(--text-muted); max-width: 900px; margin-bottom: 40px; line-height: 1.7; }
+.hero-bio strong { color: #fff; }
+.hero-actions { display: flex; gap: 20px; flex-wrap: wrap; }
+
+/* ======== O OBJETIVO ======== */
+.overview-sect { margin-bottom: 100px; }
+.objective-card .icon-header { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
+.objective-card .icon-header i { font-size: 2rem; color: var(--tech-green); }
+.objective-card h2 { font-size: 2rem; }
+.objective-card p { font-size: 1.15rem; line-height: 1.7; color: var(--text-main); }
+.objective-card strong { color: var(--tech-green); font-weight: 600;}
+
+/* ======== TIMELINE EXPERIÊNCIAS ======== */
+.timeline-sect { margin-bottom: 100px; }
+.timeline {
+    position: relative;
+    padding-left: 45px;
+    margin-top: 40px;
+}
+.timeline::before {
+    content: ''; position: absolute; left: 15px; top: 10px; bottom: 0; width: 2px;
+    background: rgba(255,255,255,0.06);
+}
+.timeline-item { position: relative; margin-bottom: 50px; }
+.timeline-item:last-child { margin-bottom: 0; }
+
+.timeline-marker {
+    position: absolute; left: -46.5px; top: 0;
+    width: 32px; height: 32px; border-radius: 50%;
+    background: var(--bg-dark); border: 2px solid var(--tech-green);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--tech-green); z-index: 10; font-size: 0.9rem;
+    box-shadow: 0 0 15px var(--tech-green-glow);
+}
+.timeline-marker.rotate i { animation: spin 4s linear infinite; }
+@keyframes spin { 100% { transform: rotate(360deg); } }
+
+.timeline-content { padding: 35px; }
+.timeline-date {
+    display: inline-block; font-size: 0.85rem; font-family: var(--font-code);
+    color: var(--tech-green); margin-bottom: 10px;
+}
+.timeline-content h3 { font-size: 1.5rem; margin-bottom: 10px; }
+.cv-list { margin-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+.cv-list li { display: flex; gap: 15px; font-size: 1.05rem; color: var(--text-muted); }
+.cv-list li strong { color: #fff; }
+.border-green { border: 1px solid var(--border-glass) !important; border-radius: 16px;}
+
+/* ======== INVENTÁRIO (SKILLS MACRO) ======== */
+.skills-sect { margin-bottom: 100px; }
+.competencies-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px;
+}
+@media (max-width: 800px) { .competencies-grid { grid-template-columns: 1fr; } }
+.comp-category { padding: 30px; }
+.comp-category h4 { font-size: 1.3rem; margin-bottom: 10px; display: flex; align-items: center; gap: 12px;}
+.tags-wrapper { display: flex; flex-wrap: wrap; gap: 10px; }
+.cv-badge {
+    background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
+    padding: 6px 12px; border-radius: 6px; font-size: 0.9rem; font-weight: 500;
+    transition: all 0.2s; cursor: default;
+}
+.cv-badge:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.3); transform: scale(1.05);}
+
+/* ======== PROJETOS ======== */
+.projects-sect { margin-bottom: 100px; }
+.project-glass {
+    display: flex; flex-direction: column; padding: 0 !important;
+    border-radius: 16px; margin-top: 40px;
+}
+@media (min-width: 900px) { .project-glass { flex-direction: row; } }
+.proj-info { flex: 1.2; padding: 50px; display: flex; flex-direction: column; justify-content: center; }
+.proj-info h3 { font-size: 2rem; margin-bottom: 10px; }
+.proj-tags { display: flex; gap: 10px; flex-wrap: wrap;}
+.proj-tags .tag { padding: 4px 12px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.1); font-family: var(--font-code); font-size: 0.8rem;}
+.tech-glow { background: var(--tech-green-dim); color: var(--tech-green); border-color: var(--border-glass) !important;}
+.proj-info p { font-size: 1.1rem; color: var(--text-muted); line-height: 1.6; }
+
+.proj-preview-container {
+    flex: 1.1; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    padding: 30px;
+    background: radial-gradient(circle at center, rgba(0, 255, 126, 0.05) 0%, transparent 60%);
+    border-left: 1px solid rgba(255,255,255,0.05);
+}
+@media (max-width: 900px) { .proj-preview-container { border-left: none; border-top: 1px solid rgba(255,255,255,0.1); padding: 50px 20px; } }
+
+/* ======== MOCKUP PREMIUM DE SMARTPHONE ======== */
+.smartphone-frame {
+    width: 320px;
+    max-width: 100%;
+    height: 640px;
+    max-height: 78vh;
+    background: #06080e;
+    border: 12px solid #1a1e29;
+    border-radius: 46px;
+    position: relative;
+    box-shadow: 
+        0 0 0 2px rgba(255, 255, 255, 0.12),
+        0 25px 70px rgba(0, 0, 0, 0.85),
+        0 0 35px rgba(0, 255, 126, 0.1);
+    overflow: hidden;
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s ease;
+    flex-shrink: 0;
+    contain: layout;
+}
+
+/* Efeito de Reflexo de Vidro Diagonal */
+.smartphone-frame::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.01) 40%, transparent 60%);
+    pointer-events: none;
+    z-index: 25;
+}
+
+/* Hover 3D com Neon Glow */
+.project-glass:hover .smartphone-frame {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 
+        0 0 0 2px rgba(0, 255, 126, 0.3),
+        0 35px 80px rgba(0, 0, 0, 0.9),
+        0 0 45px rgba(0, 255, 126, 0.2);
+}
+
+@media (max-width: 500px) {
+    .smartphone-frame {
+        width: 280px;
+        height: 520px;
+        border-width: 8px;
+        border-radius: 36px;
+    }
+}
+
+/* Dynamic Island (Câmera Pílula Flutuante) */
+.smartphone-notch {
+    position: absolute;
+    top: 8px; left: 50%;
+    transform: translateX(-50%);
+    width: 105px; height: 25px;
+    background: #000;
+    border-radius: 20px;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.8), inset 0 0 2px rgba(255, 255, 255, 0.15);
+}
+.smartphone-notch .camera-lens {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #1a2b4c 0%, #080d19 70%, #000 100%);
+    box-shadow: inset 0 0 3px rgba(0, 255, 126, 0.4);
+}
+
+/* Barra de Status do Dispositivo (Hora, Wi-Fi, Bateria) */
+.smartphone-status-bar {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 40px;
+    padding: 10px 22px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 28;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.72rem;
+    font-family: var(--font-ui);
+    font-weight: 600;
+    pointer-events: none;
+}
+.smartphone-status-bar .status-icons {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.75rem;
+}
+
+/* Loader Tecnológico com Spinner Neon */
+.smartphone-loader {
+    position: absolute;
+    inset: 0;
+    background: #070a12;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    z-index: 15;
+    transition: opacity 0.5s ease-out, visibility 0.5s ease-out;
+}
+.smartphone-loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+.spinner-neon {
+    width: 38px; height: 38px;
+    border: 3px solid rgba(0, 255, 126, 0.15);
+    border-top-color: var(--tech-green);
+    border-radius: 50%;
+    animation: spinNeon 0.8s linear infinite;
+}
+@keyframes spinNeon {
+    100% { transform: rotate(360deg); }
+}
+.smartphone-loader span {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    font-family: var(--font-code);
+    letter-spacing: 0.3px;
+}
+
+.smartphone-frame iframe {
+    width: 100%; height: 100%; border: none; display: block;
+    padding-top: 36px; /* Desconto da barra de status */
+    background: #070a12;
+}
+
+/* Fallback Premium com Screenshot Estática do Projeto */
+.iframe-preview-static {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    background: #060810;
+    z-index: 20;
+}
+
+.iframe-preview-static img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* Overlay glassmorphism com botão de acesso ao vivo */
+.iframe-preview-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 24px;
+    transition: background 0.3s ease;
+    z-index: 25;
+}
+
+/* No hover do card de projeto, o overlay aparece e a imagem é levemente ampliada */
+.project-glass:hover .iframe-preview-static img {
+    transform: scale(1.03);
+}
+
+.project-glass:hover .iframe-preview-overlay {
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(2px);
+}
+
+/* Botão de acesso ao vivo sempre visível com glassmorphism */
+.iframe-live-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: rgba(0, 255, 126, 0.15);
+    color: var(--tech-green);
+    border: 1px solid rgba(0, 255, 126, 0.5);
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(0, 255, 126, 0.2);
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.iframe-live-btn:hover {
+    background: var(--tech-green);
+    color: #000;
+    box-shadow: 0 0 30px rgba(0, 255, 126, 0.5);
+    transform: translateY(-2px);
+}
+
+/* Fallback Reformulado Elegante (sem imagem) */
+.iframe-fallback {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, #090d17 0%, #04060b 100%);
+    z-index: 20;
+    padding: 25px 20px;
+}
+.iframe-fallback-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    text-align: center;
+}
+.iframe-fallback-inner i.fa-external-link-alt {
+    font-size: 2.4rem;
+    color: var(--tech-green);
+    filter: drop-shadow(0 0 10px var(--tech-green-glow));
+}
+.iframe-fallback-inner p {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #fff;
+    margin: 0;
+    line-height: 1.3;
+}
+.iframe-fallback-inner span {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.45;
+}
+.iframe-fallback-inner a {
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    background: var(--tech-green);
+    color: #000;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    box-shadow: 0 0 15px var(--tech-green-glow);
+    transition: all 0.3s;
+}
+.iframe-fallback-inner a:hover {
+    background: #00e06d;
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(0, 255, 126, 0.5);
+}
+
+/* ======== CONTATO ======== */
+.contact-sect { margin-bottom: 80px; }
+.contact-card { text-align: center; padding: 60px 40px; }
+.contact-card h2 { font-size: 2.5rem; margin-bottom: 15px; }
+.contact-card p { font-size: 1.2rem; color: var(--text-muted); max-width: 700px; margin: 0 auto; }
+.contact-actions { display: grid; grid-template-columns: 1fr; gap: 20px; max-width: 960px; margin-left: auto; margin-right: auto;}
+@media (min-width: 600px) { .contact-actions { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 900px) { .contact-actions { grid-template-columns: repeat(4, 1fr); } }
+
+.cyber-box {
+    background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06);
+    padding: 30px; border-radius: 12px; transition: all 0.3s;
+}
+.cyber-box i { font-size: 2.5rem; color: var(--text-muted); margin-bottom: 20px; transition: color 0.3s;}
+.cyber-box h4 { font-size: 1.2rem; margin-bottom: 5px; }
+.cyber-box span { font-size: 0.95rem; color: var(--text-muted); font-family: var(--font-code);}
+
+.cyber-box:hover { background: rgba(255,255,255,0.05); transform: translateY(-5px); border-color: rgba(255,255,255,0.3); }
+.cyber-box:hover i { color: #fff; }
+.cyber-box:hover .linkedin-blue { color: #0a66c2;}
+.cyber-box:hover .whatsapp-green { color: #25d366;}
+
+/* ======== FOOTER ======== */
+.footer { text-align: center; padding: 40px 20px; border-top: 1px solid rgba(255,255,255,0.05); color: var(--text-muted); }
+
+/* ======== MEDIA QUERIES E RESPONSIVIDADE COMPLETA ======== */
+
+/* 1. DISPOSITIVOS PEQUENOS (Celulares de 320px a 374px, ex: iPhone SE, Galaxy Fold) */
+@media (max-width: 374px) {
+    .main-content { padding: 95px 12px 30px; }
+    .hero-name { font-size: 2.2rem; letter-spacing: -1px; }
+    .hero-role { font-size: 1.15rem; }
+    .hero-bio { font-size: 1.05rem; }
+    .hero-actions { flex-direction: column; width: 100%; gap: 12px; }
+    .btn-cyber, .btn-outline { width: 100%; justify-content: center; padding: 12px 16px; font-size: 0.95rem; }
+    .glass-card { padding: 22px 14px; }
+    .proj-info { padding: 22px 14px; }
+    .proj-info h3 { font-size: 1.4rem; }
+    .smartphone-frame { width: 100%; height: 460px; border-width: 6px; border-radius: 26px; }
+    .contact-card h2 { font-size: 1.8rem; }
+    .contact-card p { font-size: 1rem; }
+}
+
+/* 2. DISPOSITIVOS MÉDIOS (Celulares de 375px a 480px, ex: iPhone 12/13/14, Pixel, Galaxy S20+) */
+@media (min-width: 375px) and (max-width: 480px) {
+    .main-content { padding: 100px 16px 40px; }
+    .hero-name { font-size: 2.6rem; }
+    .hero-role { font-size: 1.25rem; }
+    .hero-actions { flex-direction: column; width: 100%; gap: 14px; }
+    .btn-cyber, .btn-outline { width: 100%; justify-content: center; }
+    .glass-card { padding: 26px 18px; }
+    .proj-info { padding: 26px 18px; }
+    .proj-info h3 { font-size: 1.6rem; }
+    .smartphone-frame { width: 280px; max-width: 100%; height: 500px; }
+}
+
+/* 3. TABLETS E PHABLETS (481px a 768px, ex: iPad mini, Tablets Android) */
+@media (min-width: 481px) and (max-width: 768px) {
+    .main-content { padding: 110px 24px 40px; }
+    .hero-name { font-size: 3.2rem; }
+    .glass-card { padding: 32px 24px; }
+    .timeline-content { padding: 28px 24px; }
+    .proj-info { padding: 35px 24px; }
+    .hero-actions { flex-direction: row; }
+}
+
+/* 4. TELAS MÉDIAS E LAPTOPS PEQUENOS (Até 900px) */
+@media (max-width: 900px) {
+    .project-glass { flex-direction: column; }
+    .proj-preview-container { border-left: none; border-top: 1px solid rgba(255,255,255,0.1); padding: 40px 16px; }
+}
+

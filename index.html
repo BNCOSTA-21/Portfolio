@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bruno Costa | Portfólio de Desenvolvedor Web</title>
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- PrismJS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- Efeito de Background e Grid Tecnológico -->
+    <div class="cyber-grid"></div>
+
+    <!-- Menu Sanduíche (Sidebar) -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <span class="sidebar-logo">Bruno Costa</span>
+            <button class="close-btn" id="closeSidebar"><i class="fas fa-times"></i></button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#apresentacao" class="nav-item"><i class="far fa-user"></i> Apresentação</a>
+            <a href="#objetivo" class="nav-item"><i class="fas fa-bullseye"></i> Sobre mim</a>
+            <a href="#habilidades" class="nav-item"><i class="fas fa-microchip"></i> Tecnologias e competências</a>
+            <a href="#projetos" class="nav-item"><i class="fas fa-laptop-code"></i> Projetos principais</a>
+            <a href="#experiencias" class="nav-item"><i class="fas fa-briefcase"></i> Experiências complementares</a>
+            <a href="#formacao" class="nav-item"><i class="fas fa-graduation-cap"></i> Formação acadêmica</a>
+            <a href="#contato" class="nav-item"><i class="far fa-envelope"></i> Contato</a>
+        </nav>
+        <div class="sidebar-footer">
+            <a href="https://github.com/BNCOSTA-21" target="_blank" class="github-btn mb-2">
+                <i class="fab fa-github"></i> Acessar GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/bruno-costa-b9424b262/" target="_blank" class="linkedin-btn">
+                <i class="fab fa-linkedin"></i> Conectar no LinkedIn
+            </a>
+        </div>
+    </div>
+
+    <!-- Header Fixa -->
+    <header class="top-bar">
+        <button class="hamburger-btn" id="openSidebar">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="top-contacts">
+            <span><i class="fas fa-phone-alt"></i> (62) 99573-6178</span>
+            <a href="https://github.com/BNCOSTA-21" target="_blank" class="top-linkedin" style="margin-left: 10px;">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/bruno-costa-b9424b262/" target="_blank" class="top-linkedin">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+        
+        <!-- Apresentação (Hero) -->
+        <section id="apresentacao" class="hero fade-in">
+            <div class="hero-badge">Desenvolvedor Web em Formação | Goiânia, Brasil</div>
+            <h1 class="hero-name">Bruno Costa <i class="fas fa-check-circle tech-green-text badge-icon"></i></h1>
+            <h2 class="hero-role">Desenvolvedor Web em Formação | <span class="tech-green-text text-glow">Banco de Dados, Automação e IA</span></h2>
+            
+            <p class="hero-bio">
+                <strong>Estudante de Gestão da Tecnologia da Informação com experiência prática em projetos web e visão de negócios.</strong><br><br>
+                Sou estudante de Gestão da Tecnologia da Informação na Estácio e desenvolvedor web em formação, com experiência prática na criação de sites, landing pages e aplicações utilizando HTML, CSS, JavaScript, Supabase, banco de dados e ferramentas de inteligência artificial.<br><br>
+                Desenvolvo projetos voltados à usabilidade, organização de dados, automação e resolução de problemas reais. Também possuo experiência com tráfego pago, vendas, atendimento e análise de métricas, conhecimentos que complementam minha formação técnica e me ajudam a compreender as necessidades dos usuários e das empresas.<br><br>
+                Busco uma oportunidade de estágio ou posição inicial em desenvolvimento web, sistemas, suporte técnico, banco de dados ou dados, na qual eu possa evoluir tecnicamente e contribuir com projetos reais.
+            </p>
+            
+            <div class="hero-actions">
+                <a href="#projetos" class="btn-cyber"><i class="fas fa-laptop-code"></i> Ver meus projetos</a>
+                <a href="https://github.com/BNCOSTA-21" target="_blank" class="btn-outline"><i class="fab fa-github"></i> Acessar GitHub</a>
+            </div>
+        </section>
+
+        <!-- Sessão de Objetivo / Sobre mim -->
+        <section id="objetivo" class="overview-sect reveal">
+            <div class="glass-card objective-card">
+                <div class="icon-header">
+                    <i class="fas fa-bullseye"></i>
+                    <h2>Objetivo Profissional</h2>
+                </div>
+                <p>
+                    Busco uma oportunidade de estágio ou posição inicial em Tecnologia da Informação, com interesse em desenvolvimento web, sistemas, banco de dados, suporte técnico e análise de dados.<br><br>Quero aplicar meus conhecimentos em projetos reais, colaborar com equipes de tecnologia e continuar evoluindo em programação, desenvolvimento de aplicações, integração de sistemas e resolução de problemas.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sessão: Skills Técnicas e Ferramentas Mapeadas -->
+        <section id="habilidades" class="skills-sect reveal delay-2">
+            <h2 class="section-title text-center"><i class="fas fa-microchip tech-green-text"></i> Tecnologias e Competências</h2>
+            <p class="section-subtitle text-center mb-5">Habilidades organizadas visualmente, com conhecimentos em tecnologia e ferramentas de negócios.</p>
+
+            <div class="competencies-grid">
+                
+                <!-- Desenvolvimento Web -->
+                <div class="comp-category glass-card border-green-heavy">
+                    <h4><i class="fas fa-laptop-code text-muted"></i> Desenvolvimento Web</h4>
+                    <div class="tags-wrapper mt-3">
+                        <span class="cv-badge tech-glow">HTML</span>
+                        <span class="cv-badge tech-glow">CSS</span>
+                        <span class="cv-badge tech-glow">JavaScript</span>
+                        <span class="cv-badge">DOM</span>
+                        <span class="cv-badge">Interfaces responsivas</span>
+                        <span class="cv-badge">Desenvolvimento mobile-first</span>
+                        <span class="cv-badge">Landing pages</span>
+                        <span class="cv-badge">Validação de formulários</span>
+                        <span class="cv-badge">Testes de funcionalidades</span>
+                        <span class="cv-badge">Identificação e correção de erros</span>
+                    </div>
+                </div>
+
+                <!-- Programação e Dados -->
+                <div class="comp-category glass-card">
+                    <h4><i class="fas fa-database text-muted"></i> Programação e Dados</h4>
+                    <div class="tags-wrapper mt-3">
+                        <span class="cv-badge">Lógica de programação</span>
+                        <span class="cv-badge">Linguagem C</span>
+                        <span class="cv-badge">Python básico</span>
+                        <span class="cv-badge">Supabase</span>
+                        <span class="cv-badge">Banco de dados</span>
+                        <span class="cv-badge">Modelagem básica de dados</span>
+                        <span class="cv-badge">Consultas e organização de informações</span>
+                        <span class="cv-badge">Consumo e integração de APIs em projetos</span>
+                    </div>
+                </div>
+
+                <!-- Inteligência Artificial -->
+                <div class="comp-category glass-card">
+                    <h4><i class="fas fa-robot text-muted"></i> Inteligência Artificial</h4>
+                    <div class="tags-wrapper mt-3">
+                        <span class="cv-badge">Uso avançado de ferramentas de inteligência artificial</span>
+                        <span class="cv-badge">Criação e refinamento de prompts</span>
+                        <span class="cv-badge">Utilização de IA no desenvolvimento e na produtividade</span>
+                        <span class="cv-badge">Apoio à programação, documentação e testes</span>
+                        <span class="cv-badge">Integração de recursos de IA em projetos</span>
+                        <span class="cv-badge">Análise crítica e validação das respostas geradas por IA</span>
+                    </div>
+                </div>
+
+                <!-- Ferramentas e Desenvolvimento -->
+                <div class="comp-category glass-card">
+                    <h4><i class="fas fa-tools text-muted"></i> Ferramentas e Desenvolvimento</h4>
+                    <div class="tags-wrapper mt-3">
+                        <span class="cv-badge">Git e GitHub</span>
+                        <span class="cv-badge">Supabase</span>
+                        <span class="cv-badge">Hospedagem e publicação de aplicações</span>
+                        <span class="cv-badge">APIs</span>
+                        <span class="cv-badge">Ferramentas de desenvolvimento assistido por IA</span>
+                        <span class="cv-badge">Testes de interface e funcionalidades</span>
+                    </div>
+                </div>
+                
+                <!-- Negócios e Análise -->
+                <div class="comp-category glass-card" style="grid-column: 1 / -1; max-width: 800px; margin: 0 auto;">
+                    <h4><i class="fas fa-chart-line text-muted"></i> Negócios e Análise (Complementares)</h4>
+                    <div class="tags-wrapper mt-3">
+                        <span class="cv-badge">Meta Ads</span>
+                        <span class="cv-badge">Google Ads</span>
+                        <span class="cv-badge">TikTok Ads</span>
+                        <span class="cv-badge">Testes A/B</span>
+                        <span class="cv-badge">Análise de CTR, CPC, CPA e ROAS</span>
+                        <span class="cv-badge">CRM</span>
+                        <span class="cv-badge">Atendimento ao cliente</span>
+                        <span class="cv-badge">Vendas consultivas</span>
+                        <span class="cv-badge">Organização de pipeline</span>
+                        <span class="cv-badge">Identificação de necessidades dos usuários</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Sessão: Projetos Tecnológicos Publicados -->
+        <section id="projetos" class="projects-sect reveal delay-3">
+            <h2 class="section-title"><i class="fas fa-project-diagram tech-green-text"></i> Projetos Principais</h2>
+            <p class="section-subtitle mb-5">Projetos reais e de estudo, aplicando desenvolvimento web e resolução de problemas.</p>
+            
+            <!-- Projeto 1: Astro -->
+            <div class="project-glass glass-card hover-glow mb-5">
+                <div class="proj-info">
+                    <h3>Astro — Aplicação de Gestão Financeira</h3>
+                    <div class="proj-tags mt-2 mb-3">
+                        <span class="tag tech-glow">Em desenvolvimento</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Supabase</span>
+                        <span class="tag">APIs</span>
+                        <span class="tag">Ferramentas de IA</span>
+                    </div>
+                    <p>Aplicação web voltada à organização de finanças pessoais e vendas, com dashboard, transações, metas, relatórios, calendário, lembretes e assistente financeiro com inteligência artificial.</p>
+                    
+                    <p class="mt-3"><strong>Minha participação:</strong></p>
+                    <ul class="cv-list" style="margin-top: 10px; margin-bottom: 15px;">
+                        <li><i class="fas fa-angle-right tech-green-text"></i> Planejamento do produto;</li>
+                        <li><i class="fas fa-angle-right tech-green-text"></i> Desenvolvimento e evolução da interface;</li>
+                        <li><i class="fas fa-angle-right tech-green-text"></i> Estruturação dos fluxos e regras de negócio;</li>
+                        <li><i class="fas fa-angle-right tech-green-text"></i> Organização do banco de dados;</li>
+                        <li><i class="fas fa-angle-right tech-green-text"></i> Integração de recursos de inteligência artificial;</li>
+                        <li><i class="fas fa-angle-right tech-green-text"></i> Testes de funcionalidades;</li>
+                        <li><i class="fas fa-angle-right tech-green-text"></i> Identificação e correção de problemas;</li>
+                        <li><i class="fas fa-angle-right tech-green-text"></i> Desenvolvimento com foco em experiência do usuário e dispositivos móveis.</li>
+                    </ul>
+
+                    <p><strong>Status:</strong> Em desenvolvimento.</p>
+                    
+                    <div style="display:flex; gap:15px; flex-wrap:wrap; margin-top: 15px;">
+                        <a href="astro-preview.html" target="_blank" class="btn-cyber mt-4">
+                            VER PREVIEW <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="proj-preview-container">
+                    <div class="smartphone-frame">
+                        <!-- Dynamic Island com sensor da câmera -->
+                        <div class="smartphone-notch">
+                            <span class="camera-lens"></span>
+                        </div>
+                        <!-- Barra de Status do Dispositivo -->
+                        <div class="smartphone-status-bar">
+                            <span class="status-time">09:41</span>
+                            <div class="status-icons">
+                                <i class="fas fa-wifi"></i>
+                                <i class="fas fa-battery-full"></i>
+                            </div>
+                        </div>
+                        <!-- Loader Tecnológico de Carregamento -->
+                        <div class="smartphone-loader">
+                            <div class="spinner-neon"></div>
+                            <span>Carregando projeto...</span>
+                        </div>
+                        <!-- Frame do Projeto Live -->
+                        <iframe src="astro-preview.html" frameborder="0" title="Astro IA Preview"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 2: Risco Zero (Front-End) -->
+            <div class="project-glass glass-card hover-glow mb-5">
+                <div class="proj-info">
+                    <h3>Site Institucional: Risco Zero</h3>
+                    <div class="proj-tags mt-2 mb-3">
+                        <span class="tag">Publicado</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Responsivo</span>
+                    </div>
+                    <p>Objetivo comercial do site é atuar como uma página de conversão (Landing Page) para o segmento de proteção veicular.</p>
+                    
+                    <p class="mt-3"><strong>Minha participação:</strong> Desenvolvimento da estrutura visual, responsividade, formulários de contato, estruturação das páginas e organização das informações. O projeto foi desenvolvido considerando a otimização da experiência em dispositivos móveis (Mobile-First).</p>
+                    
+                    <p class="mt-3"><strong>Status:</strong> Publicado.</p>
+                    
+                    <div style="display:flex; gap:15px; flex-wrap:wrap; margin-top: 15px;">
+                        <a href="https://riscozeroprotecaoveicular.com.br/" target="_blank" class="btn-cyber mt-4">
+                            ACESSAR PROJETO <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="proj-preview-container">
+                    <div class="smartphone-frame">
+                        <!-- Dynamic Island com sensor da câmera -->
+                        <div class="smartphone-notch">
+                            <span class="camera-lens"></span>
+                        </div>
+                        <!-- Barra de Status do Dispositivo -->
+                        <div class="smartphone-status-bar">
+                            <span class="status-time">09:41</span>
+                            <div class="status-icons">
+                                <i class="fas fa-wifi"></i>
+                                <i class="fas fa-battery-full"></i>
+                            </div>
+                        </div>
+                        <!-- Loader Tecnológico de Carregamento -->
+                        <div class="smartphone-loader">
+                            <div class="spinner-neon"></div>
+                            <span>Carregando projeto...</span>
+                        </div>
+                        <!-- Frame do Projeto Live -->
+                        <iframe src="https://riscozeroprotecaoveicular.com.br/" frameborder="0" title="Risco Zero View" data-preview-img="img/risco-zero-preview.png" data-project-url="https://riscozeroprotecaoveicular.com.br/"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 3: JVS Monitoramento -->
+            <div class="project-glass glass-card hover-glow mb-5">
+                <div class="proj-info">
+                    <h3>Site: JVS Monitoramento</h3>
+                    <div class="proj-tags mt-2 mb-3">
+                        <span class="tag">Publicado</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Responsivo</span>
+                    </div>
+                    <p>Objetivo comercial do site é apresentar os serviços de rastreamento e monitoramento automotivo da empresa, facilitando o contato de clientes.</p>
+                    
+                    <p class="mt-3"><strong>Minha participação:</strong> Desenvolvimento da estrutura visual, responsividade, organização das informações e experiência em dispositivos móveis. A navegação foi pensada para ser rápida e direta ao ponto.</p>
+                    
+                    <p class="mt-3"><strong>Status:</strong> Publicado.</p>
+
+                    <div style="display:flex; gap:15px; flex-wrap:wrap; margin-top: 15px;">
+                        <a href="https://jvsmonitoramento.com/" target="_blank" class="btn-cyber mt-4">
+                            ACESSAR PROJETO <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="proj-preview-container">
+                    <div class="smartphone-frame">
+                        <!-- Dynamic Island com sensor da câmera -->
+                        <div class="smartphone-notch">
+                            <span class="camera-lens"></span>
+                        </div>
+                        <!-- Barra de Status do Dispositivo -->
+                        <div class="smartphone-status-bar">
+                            <span class="status-time">09:41</span>
+                            <div class="status-icons">
+                                <i class="fas fa-wifi"></i>
+                                <i class="fas fa-battery-full"></i>
+                            </div>
+                        </div>
+                        <!-- Loader Tecnológico de Carregamento -->
+                        <div class="smartphone-loader">
+                            <div class="spinner-neon"></div>
+                            <span>Carregando projeto...</span>
+                        </div>
+                        <!-- Frame do Projeto Live -->
+                        <iframe src="https://jvsmonitoramento.com/" frameborder="0" title="JVS Monitoramento View" data-preview-img="img/jvs-preview.png" data-project-url="https://jvsmonitoramento.com/"></iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Projeto 4: Plataforma iGaming -->
+            <div class="project-glass glass-card hover-glow mb-5">
+                <div class="proj-info">
+                    <h3>Protótipo de Plataforma iGaming</h3>
+                    <div class="proj-tags mt-2 mb-3">
+                        <span class="tag tech-glow">Estudo / Portfólio</span>
+                        <span class="tag">Banco de Dados</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Integrações</span>
+                    </div>
+                    <p>Protótipo desenvolvido para estudo de regras de negócio, usuários, saldos, transações, banco de dados e integração entre diferentes áreas de uma aplicação web.</p>
+                    
+                    <p class="mt-3"><strong>Minha participação:</strong> Desenvolvimento do layout, integração simulada de transações, gestão de sessão e modelagem básica de dados.</p>
+                    
+                    <p class="mt-3"><strong>Principais funcionalidades:</strong> Cadastro, controle de saldo, simulação de transações.</p>
+                    
+                    <p class="mt-3"><strong>Status:</strong> Protótipo funcional desenvolvido para aprendizado e demonstração de conceitos de desenvolvimento web, banco de dados e regras de negócio.</p>
+                    
+                    <div style="display:flex; gap:15px; flex-wrap:wrap; margin-top: 15px;">
+                        <a href="https://funny-parfait-be817e.netlify.app/" target="_blank" class="btn-cyber mt-4">
+                            ACESSAR PROJETO <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="proj-preview-container">
+                    <div class="smartphone-frame">
+                        <!-- Dynamic Island com sensor da câmera -->
+                        <div class="smartphone-notch">
+                            <span class="camera-lens"></span>
+                        </div>
+                        <!-- Barra de Status do Dispositivo -->
+                        <div class="smartphone-status-bar">
+                            <span class="status-time">09:41</span>
+                            <div class="status-icons">
+                                <i class="fas fa-wifi"></i>
+                                <i class="fas fa-battery-full"></i>
+                            </div>
+                        </div>
+                        <!-- Loader Tecnológico de Carregamento -->
+                        <div class="smartphone-loader">
+                            <div class="spinner-neon"></div>
+                            <span>Carregando projeto...</span>
+                        </div>
+                        <!-- Frame do Projeto Live -->
+                        <iframe src="https://funny-parfait-be817e.netlify.app/" frameborder="0" title="Jump Royal iGaming"></iframe>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Sessão: Experiência Profissional (Experiências Complementares) -->
+        <section id="experiencias" class="timeline-sect reveal delay-1">
+            <h2 class="section-title"><i class="fas fa-briefcase tech-green-text"></i> Experiências Complementares</h2>
+            <p class="section-subtitle">Conhecimentos de negócios que agregam visão estratégica à minha formação técnica.</p>
+
+            <div class="timeline">
+                
+                <!-- XP: Tráfego -->
+                <div class="timeline-item border-green">
+                    <div class="timeline-marker rotate"><i class="fas fa-chart-line"></i></div>
+                    <div class="timeline-content glass-card hover-glow">
+                        <h3>Gestão de Tráfego e Marketing Digital</h3>
+                        <span class="timeline-date">Foco Analítico e Dados</span>
+                        <p class="mt-3">Experiência com planejamento, acompanhamento e otimização de campanhas digitais. Atuação com análise de métricas, testes A/B, geração de leads e identificação de oportunidades de melhoria.</p>
+                        <ul class="cv-list">
+                            <li><i class="fas fa-angle-right tech-green-text"></i> Participação na gestão e no acompanhamento de campanhas com investimento diário agregado superior a R$ 50 mil.</li>
+                            <li><i class="fas fa-angle-right tech-green-text"></i> Acompanhamento em métricas (CTR, CPL, ROAS) e teste contínuo (A/B) com foco na experiência e retenção dos usuários.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- XP: SDR/Closer -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"><i class="fas fa-comments-dollar"></i></div>
+                    <div class="timeline-content glass-card hover-glow">
+                        <h3>Vendas Consultivas e Atendimento ao Cliente</h3>
+                        <span class="timeline-date">Processos Comerciais B2B/B2C</span>
+                        <p class="mt-3">Experiência com atendimento, identificação de necessidades, negociação, tratamento de objeções e acompanhamento de clientes por meio de sistemas de CRM.</p>
+                        <ul class="cv-list">
+                            <li><i class="fas fa-angle-right tech-green-text"></i> Organização de informações de clientes em sistemas CRM. Utilização dos CRMs Pivotal e GoldMine.</li>
+                            <li><i class="fas fa-angle-right tech-green-text"></i> Acompanhamento de oportunidades e negociações, registro de contatos e atualização do pipeline comercial.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Sessão: Formação Acadêmica -->
+        <section id="formacao" class="timeline-sect reveal delay-1" style="padding-top: 40px; padding-bottom: 60px;">
+            <h2 class="section-title"><i class="fas fa-graduation-cap tech-green-text"></i> Formação Acadêmica</h2>
+
+            <div class="timeline" style="margin-top: 40px;">
+                <div class="timeline-item border-green">
+                    <div class="timeline-marker rotate"><i class="fas fa-university"></i></div>
+                    <div class="timeline-content glass-card hover-glow dev-card">
+                        <h3>Gestão da Tecnologia da Informação — Estácio</h3>
+                        <span class="timeline-date">Cursando | 2º período</span>
+                        <p class="mt-3">Conhecimentos em desenvolvimento abordados e aplicados durante a formação:</p>
+                        <ul class="cv-list mt-3">
+                            <li><i class="fas fa-angle-right tech-green-text"></i> Lógica de programação;</li>
+                            <li><i class="fas fa-angle-right tech-green-text"></i> Linguagem C;</li>
+                            <li><i class="fas fa-angle-right tech-green-text"></i> Python básico;</li>
+                            <li><i class="fas fa-angle-right tech-green-text"></i> Desenvolvimento web;</li>
+                            <li><i class="fas fa-angle-right tech-green-text"></i> Banco de dados;</li>
+                            <li><i class="fas fa-angle-right tech-green-text"></i> Análise e resolução de problemas;</li>
+                            <li><i class="fas fa-angle-right tech-green-text"></i> Noções de sistemas e suporte técnico.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sessão de Contato -->
+        <section id="contato" class="contact-sect reveal">
+            <div class="glass-card contact-card">
+                <h2>Vamos construir soluções juntos</h2>
+                <p>Estou disponível para oportunidades de estágio e posições iniciais em Tecnologia da Informação. Tenho interesse em colaborar com equipes de desenvolvimento, participar de projetos reais e continuar evoluindo em programação, sistemas, banco de dados, suporte técnico e inteligência artificial.<br><br>Conheça meus projetos, acesse meu GitHub ou entre em contato pelo LinkedIn e WhatsApp.</p>
+                <div class="contact-actions mt-4">
+                    <a href="#projetos" class="cyber-box" style="border-color: rgba(255,255,255,0.15);">
+                        <i class="fas fa-laptop-code" style="color: #fff;"></i>
+                        <h4>Ver meus projetos</h4>
+                        <span>Visualizar portfólio</span>
+                    </a>
+                    <a href="https://github.com/BNCOSTA-21" target="_blank" class="cyber-box" style="border-color: rgba(255,255,255,0.15);">
+                        <i class="fab fa-github" style="color: #fff;"></i>
+                        <h4>Acessar GitHub</h4>
+                        <span>@BNCOSTA-21</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/bruno-costa-b9424b262/" target="_blank" class="cyber-box">
+                        <i class="fab fa-linkedin linkedin-blue"></i>
+                        <h4>Conectar no LinkedIn</h4>
+                        <span>bruno-costa-b9424b262</span>
+                    </a>
+                    <a href="https://wa.me/5562995736178" target="_blank" class="cyber-box wa-box">
+                        <i class="fab fa-whatsapp whatsapp-green"></i>
+                        <h4>Entrar em contato</h4>
+                        <span>(62) 99573-6178</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Desenvolvido por <strong>Bruno Costa</strong> &copy; 2026. <br> Estudante de Gestão da Tecnologia da Informação.</p>
+    </footer>
+
+    <!-- Scripts e Bibliotecas de Animação -->
+    <!-- PrismJS para realce de sintaxe -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+    
+    <!-- GSAP & ScrollTrigger: Animações rápidas e fluidas de texto e revelação ao rolar o scroll -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- Motion.dev: Animação moderna de entrada e microinterações de hover nos cards/blocos -->
+    <script src="https://cdn.jsdelivr.net/npm/motion@11.11.17/dist/motion.js"></script>
+
+    <!-- Script Principal da Aplicação (Manipulação DOM, GSAP, Motion e Interatividade) -->
+    <script src="js/script.js"></script>
+</body>
+</html>
